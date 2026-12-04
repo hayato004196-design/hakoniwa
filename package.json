@@ -1,0 +1,22 @@
+{
+  "name": "hakoniwa",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy",
+    "cf-typegen": "wrangler types"
+  },
+  "dependencies": {
+    "@hakoniwajs/cloudflare": "0.1.8",
+    "@hakoniwajs/core": "0.1.8"
+  },
+  "devDependencies": {
+    "@cloudflare/workers-types": "5.20260925.1",
+    "typescript": "^7.0.2",
+    "wrangler": "^4.139.0"
+  }
+}
